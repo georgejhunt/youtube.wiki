@@ -58,9 +58,9 @@ python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1z
 
 NOTE: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
-### Using Ubuntu 22.04
+### Using Ubuntu 22.04 + libzim tips
 
-Ubuntu 22.04 works great as of 2022-10-05 (the above cookbook works).  Here are 3 ways to install libzim:
+Ubuntu 22.04 works great as of 2022-10-05 (with the instructions above).  Where you need to install libzim, here are 3 different ways:
 
 1) Run `apt install libzim` which installs libzim 7.2.0 from 2022-01-20 (easy!)
 2) Install Kiwix's latest official release from https://download.openzim.org/release/libzim/
@@ -72,7 +72,7 @@ a) `wget https://download.openzim.org/release/libzim/libzim_linux-x86_64-8.0.1.t
 
 b) `tar xvf libzim_linux-x86_64-8.0.1.tar.gz`
 
-c) Copy 1 file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.0.1/lib/x86_64-linux-gnu` to:
-`/usr/local/lib/x86_64-linux-gnu`
+c) Copy 1 file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.0.1/lib/x86_64-linux-gnu` to directory:
+`/usr/local/lib/x86_64-linux-gnu/`
 
 d) Run `ldconfig`.  OPTIONAL: run `ldconfig -p | grep libzim` to verify it's installed.  OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
