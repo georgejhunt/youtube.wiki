@@ -66,6 +66,6 @@ b) `tar xvf libzim_linux-x86_64-8.0.1.tar.gz`
 c) Copy the 1 file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.0.1/lib/x86_64-linux-gnu` to :
 `/usr/local/lib/x86_64-linux-gnu`
 
-d) Run ldconfig
+d) Run `ldconfig`
    
 NOTE: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to dispay 0 (a local screen) that is not forwarded to a remote ssh session.to the youtube wiki!
