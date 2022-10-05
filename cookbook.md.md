@@ -56,7 +56,7 @@ python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1z
 12. Get clear in your mind the difference between loading system software (apt-get install ..) vs installing python programs in yor venv with "pip install"
 13. Searching for system programs involves "apt-cache search (look for item)". https://pypi.org is really challenging to find the correct python package -- there are so many of them from authors unknown.
 
-# Using Ubuntu 22.04
+### Using Ubuntu 22.04
 For a proper installation under ubuntu 22.04, you must choose between the libzim available as a library running `apt  install libzim` which is version 7.1.2 or the latest version available on openzim.org. To choose the latter, do :
 
 a) `wget https://download.openzim.org/release/libzim/libzim_linux-x86_64-8.0.1.tar.gz`
