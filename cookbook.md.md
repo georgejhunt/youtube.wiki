@@ -1,10 +1,11 @@
-Welcome ## Communicate the Easiest Setup
+# Welcome 
+## Communicate the Easiest Setup
 #### General observations
-* The process of creating Zim files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge.
-* Libzim is documented to work with Ubuntu 20.04.
-* youtube2zim has many references to using python 3.8.
-* Ubuntu 22.04 comes with python 3.9, whereas Ubuntu 20.04 installs python 3.8 by default.
-* When I tried to install python 3.8 on a rpi debian 11, I had lots of compatibility issues I had not had on Ubuntu 20.04.
+* The process of creating Zim files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge. Hopefully, latest versions of the following dependencies have been tested on Ubuntu 22.04 with Python 3.10 and worked well to generate ZIM files off youtube playlists.
+* [Libzim](https://github.com/openzim/libzim)
+* [Zimscraperlib](https://github.com/openzim/python-scraperlib)
+
+However, for ease of use, the configuration instructions in this guide will assume ubuntu 20.04 installed in a vm.
 
 #### Proposed strategy
 1. All work with "tubetools" requires that you have a goodle account, and are signed in (this gives you access to playlists in your channel).
@@ -37,7 +38,7 @@ pip install --upgrade oauth2client
 7. get the assets that will be copied into each zim
 ```
 cd /opt/iiab
-git clone https://github.com/openzim/youtube2zim
+git clone --branch tubetools https://github.com/openzim/youtube2zim
 cd /opt/iiab/youtube
 ./get_js_deps.sh
 ```
@@ -49,10 +50,22 @@ cd /opt/iiab/youtube
 source /opt/iiab/youtube_env/bin/activate
 python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
-9. A folder was created at /output containing a zim file with a size of 2.2GB. Not yet tested.
+9. A folder was created at /output containing a zim file with a size of 2.2GB and a log file (run.log).
 10. This cookbook is intended to focus on "setup". I will update it from time to time as I discover shortcomings as I work with a new vbox instance.
 11. Look for specific "footprints" which will serve as examples of how to use tubetools.
 12. Get clear in your mind the difference between loading system software (apt-get install ..) vs installing python programs in yor venv with "pip install"
 13. Searching for system programs involves "apt-cache search (look for item)". https://pypi.org is really challenging to find the correct python package -- there are so many of them from authors unknown.
+
+# Using Ubuntu 22.04
+For a proper installation under ubuntu 22.04, you must choose between the libzim available as a library running `apt  install libzim` which is version 7.1.2 or the latest version available on openzim.org. To choose the latter, do :
+
+a) `wget https://download.openzim.org/release/libzim/libzim_linux-x86_64-8.0.1.tar.gz`
+
+b) `tar xvf libzim_linux-x86_64-8.0.1.tar.gz`
+
+c) Copy the 1 file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.0.1/lib/x86_64-linux-gnu` to :
+`/usr/local/lib/x86_64-linux-gnu`
+
+d) Run ldconfig
    
 NOTE: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to dispay 0 (a local screen) that is not forwarded to a remote ssh session.to the youtube wiki!
