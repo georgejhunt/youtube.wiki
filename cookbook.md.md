@@ -1,7 +1,7 @@
 # Welcome 
 ## Communicate the Easiest Setup
 #### General observations
-* The process of creating Zim files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge. Hopefully, latest versions of the following dependencies have been tested on Ubuntu 22.04 with Python 3.10 and worked well to generate ZIM files off youtube playlists.
+* The process of creating ZIM files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge. Hopefully, latest versions of the following dependencies have been tested on Ubuntu 22.04 with Python 3.10 and worked well to generate ZIM files off youtube playlists.
 * [Libzim](https://github.com/openzim/libzim)
 * [Zimscraperlib](https://github.com/openzim/python-scraperlib)
 
@@ -9,8 +9,8 @@ However, for ease of use, the configuration instructions in this guide will assu
 
 #### Proposed strategy
 1. All work with "tubetools" requires that you have a goodle account, and are signed in (this gives you access to playlists in your channel).
-1. Download https://mirror.pit.teraswitch.com/ubuntu-releases/20.04.5/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors.
-1. Load Ubuntu 20.04 iso on vbox -- assumes that most people can be running vbox on whatever machine they usse. To set up vbox:
+2. Download https://mirror.pit.teraswitch.com/ubuntu-releases/20.04.5/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors.
+3. Load Ubuntu 20.04 iso on vbox -- assumes that most people can be running vbox on whatever machine they usse. To set up vbox:
     * Make sure to size the virtual disk (.vdi file) big enough.
     * Enable guest extensions (under "devices" tab)
     * Enable shared folders with the host.
@@ -35,7 +35,7 @@ pip install --upgrade google-api-python-client
 pip install --upgrade google-auth-oauthlib google-auth-httplib2
 pip install --upgrade oauth2client
 ```
-7. Get the assets that will be copied into each zim
+7. Get the assets that will be copied into each zim:
 ```
 cd /opt/iiab
 git clone --branch tubetools https://github.com/openzim/youtube2zim
