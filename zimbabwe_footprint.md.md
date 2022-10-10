@@ -2,7 +2,7 @@
 1. There was an initial list of youtube videos which appeared to be exam preparation for upper level students.
 2. My initial concern was that the list was too long, and that navigation to find the correct video within the zim file might not be very friendly.
 3. The field volunteer cut down the list to 37 videos, which still seems long, but better.
-4. The input was a google spread sheet at https://docs.google.com/spreadsheets/d/1yxm93GH8SAerAeoomKZaqQIVGulfgxO_oqn6z0_xS-w/edit#gid=0
+4. The input was a google spreadsheet at https://docs.google.com/spreadsheets/d/1yxm93GH8SAerAeoomKZaqQIVGulfgxO_oqn6z0_xS-w/edit
 5. Looking for a way to bring the list down to my machine, I noticed the "Download to cvs" option under the "File" tab.
 6. Once the list downloaded to my machine, I wrote the short python program to pick out just the video Id (11 random characters). See csv2ytid.py.
 7. This created a file with 37 lines:
