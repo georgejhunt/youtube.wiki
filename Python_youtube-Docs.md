@@ -8,6 +8,11 @@
 ```
 ['__class__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '_get_entry_by_id', 'all_entry_count', 'article_count', 'check', 'checksum', 'entry_count', 'filename', 'filesize', 'get_entry_by_path', 'get_entry_by_title', 'get_illustration_item', 'get_illustration_sizes', 'get_metadata', 'get_metadata_item', 'has_checksum', 'has_entry_by_path', 'has_entry_by_title', 'has_fulltext_index', 'has_illustration', 'has_main_entry', 'has_new_namespace_scheme', 'has_title_index', 'is_multipart', 'main_entry', 'metadata_keys', 'uuid'] 
 ```
+>>> dir(libzim.Entry)
+```
+['__class__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pyx_vtable__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '_index', 'get_item', 'get_redirect_entry', 'is_redirect', 'path', 'title']
+
+```
 >>> dir(libzim.Item)
 ```
 ['__class__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pyx_vtable__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__setstate__', '__sizeof__', '__str__', '__subclasshook__', '_index', 'content', 'mimetype', 'path', 'size', 'title']
