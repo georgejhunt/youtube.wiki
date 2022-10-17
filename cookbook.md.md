@@ -30,10 +30,10 @@ sudo virtualenv --python /usr/bin/python3.8 /opt/iiab/yt-venv
 6. Enable the venv and install some python packages in it:
 ```
 source /opt/iiab/yt-venv/bin/activate
-pip3 install youtube_dl youtube2zim yt_dlp pytube zimscraperlib
-pip install --upgrade google-api-python-client
-pip install --upgrade google-auth-oauthlib google-auth-httplib2
-pip install --upgrade oauth2client
+pip3 install youtube2zim yt_dlp pytube zimscraperlib
+pip3 install --upgrade google-api-python-client
+pip3 install --upgrade google-auth-oauthlib google-auth-httplib2
+pip3 install --upgrade oauth2client
 ```
 7. Get the assets that will be copied into each zim:
 ```
