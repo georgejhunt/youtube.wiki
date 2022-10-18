@@ -38,7 +38,7 @@ pip3 install --upgrade oauth2client
 7. Get the assets that will be copied into each zim:
 ```
 cd /opt/iiab
-git clone --branch tubetools https://github.com/openzim/youtube
+git clone --branch tubetools https://github.com/georgejhunt/youtube
 cd /opt/iiab/youtube
 ./get_js_deps.sh
 ```
