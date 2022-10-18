@@ -76,3 +76,7 @@ c) Copy 1 file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.s
 `/usr/local/lib/x86_64-linux-gnu/`
 
 d) Run `ldconfig`.  OPTIONAL: run `ldconfig -p | grep libzim` to verify it's installed.  OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
+
+---
+#### Notes:
+A recent test under Ubuntu 22.10 with two different versions of libzim (7.2.0 and 8.0.1) failed. The cause is not yet clear, but it is known to affect ffmpeg which did not find the libzimg.so.2 library. See the log at http://sprunge.us/yg4Rnu.
