@@ -62,7 +62,7 @@ NOTE: As I often do, I started working on youtube2zim remotely over ssh.  But it
 
 Ubuntu 22.04 or 22.10 works great as of 2022-10-20 (with the instructions above).  When you need to install libzim, here are 3 different ways:
 
-1) Run `apt install libzim` which installs libzim 7.2.0 from 2022-01-20 (on 22.04) or 7.2.2 from 2022-05-18 (on 22.10).
+1) Run `apt install libzim-dev` which installs libzim 7.2.0 from 2022-01-20 (on 22.04) or 7.2.2 from 2022-05-18 (on 22.10).
 2) Or, install Kiwix's latest official release from https://download.openzim.org/release/libzim/
 3) Or, install Kiwix's latest "nightly" (experimental, risky) build from https://download.openzim.org/nightly/ if you're helping test Kiwix's very latest.
 
