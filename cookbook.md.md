@@ -58,13 +58,13 @@ python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1z
 
 NOTE: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
-### Using Ubuntu 22.04 + libzim tips
+### Using Ubuntu 22.04 or 22.10 + libzim tips
 
-Ubuntu 22.04 works great as of 2022-10-05 (with the instructions above).  When you need to install libzim, here are 3 different ways:
+Ubuntu 22.04 or 22.10 works great as of 2022-10-20 (with the instructions above).  When you need to install libzim, here are 3 different ways:
 
-1) Run `apt install libzim` which installs libzim 7.2.0 from 2022-01-20 (easy!)
-2) Install Kiwix's latest official release from https://download.openzim.org/release/libzim/
-3) Install Kiwix's latest "nightly" (experimental, risky) build from https://download.openzim.org/nightly/ if you're helping test Kiwix's very latest.
+1) Run `apt install libzim` which installs libzim 7.2.0 from 2022-01-20 (on 22.04) or 7.2.2 from 2022-05-18 (on 22.10).
+2) Or, install Kiwix's latest official release from https://download.openzim.org/release/libzim/
+3) Or, install Kiwix's latest "nightly" (experimental, risky) build from https://download.openzim.org/nightly/ if you're helping test Kiwix's very latest.
 
 Example instructions to help with 2. or 3. above:
 
