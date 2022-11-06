@@ -33,7 +33,7 @@ sudo apt install wget build-essential libncursesw5-dev libssl-dev \
 sudo virtualenv --python /usr/bin/python3.8 /opt/iiab/yt-venv
 ```
 
-ALTERNATIVE: If you want a more recent Libzim (instead of `libzim-dev` provided by the OS above) see the [separate explanation](#Libzim-tips) below.
+ALTERNATIVE: If you want a more recent Libzim (instead of `libzim-dev` above, provided by the OS) see the [separate explanation](#Libzim-tips) below.
 
 7. Enable the venv and install some python packages in it:
 
