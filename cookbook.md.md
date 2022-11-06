@@ -62,7 +62,7 @@ source /opt/iiab/youtube_env/bin/activate
 python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
 
-10. A folder was created at /output containing a ZIM file with a size of 2.2GB and a log file (run.log).
+10. A folder was created at `/output` containing a ZIM file with a size of 2.2GB and a log file (run.log).
 11. This cookbook is intended to focus on "setup". I will update it from time to time as I discover shortcomings as I work with a new vbox instance.
 12. Look for specific "footprints" which will serve as examples of how to use tubetools.
 13. Get clear in your mind the difference between loading system software (apt-get install ..) vs installing python programs in your venv with "pip install"
