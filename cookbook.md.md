@@ -33,6 +33,8 @@ sudo apt install wget build-essential libncursesw5-dev libssl-dev \
 sudo virtualenv --python /usr/bin/python3.8 /opt/iiab/yt-venv
 ```
 
+ALTERNATIVE: If you want a more recent Libzim, see the [separate explanation](#using-ubuntu-2204-or-2210--Libzim-tips) below.
+
 7. Enable the venv and install some python packages in it:
 
 ```
@@ -70,9 +72,9 @@ python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1z
 
 NOTE from GH: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
-### Using Ubuntu 22.04 or 22.10 + libzim tips
+### Using Ubuntu 22.04 or 22.10 + Libzim tips
 
-Ubuntu 22.04 or 22.10 work great as of 2022-10-20 (with the instructions above).  When you need to install libzim (in Step 5. above) here are 3 different ways:
+Ubuntu 22.04 or 22.10 work great as of 2022-10-20 (with the instructions above).  When you need to install libzim (in Step 6. above) here are 3 different ways:
 
 1) Run `apt install libzim-dev` which installs libzim 7.2.0 from 2022-01-20 (on 22.04) or 7.2.2 from 2022-05-18 (on 22.10).
 2) Or, install Kiwix's latest official release from https://download.openzim.org/release/libzim/
