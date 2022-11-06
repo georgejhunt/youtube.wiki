@@ -4,7 +4,7 @@
 
 The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.  These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge.
 
-We originally recommended Ubuntu 20.04 (Python 3.8).  As of November 2022, we recommend Ubuntu 22.04 (Python 3.10) or 22.10 (Python 3.10).
+We originally recommended Ubuntu 20.04 (Python 3.8).  As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10).
 
 Consider using these latest Kiwix library releases, to help ensure ZIM files are more future-proof:
 
@@ -65,7 +65,7 @@ cd /opt/iiab/youtube
 # top level options for youtube2zim
 
 source /opt/iiab/youtube_env/bin/activate
-python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
+python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
 
 10. A folder was created at `/output` containing a ZIM file with a size of 2.2GB and a log file (run.log).
