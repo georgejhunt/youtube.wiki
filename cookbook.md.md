@@ -6,7 +6,7 @@
 * [Libzim](https://github.com/openzim/libzim)
 * [Zimscraperlib](https://github.com/openzim/python-scraperlib) (python-scraperlib)
 
-However, for ease of use, the configuration instructions in this guide will assume Ubuntu 20.04 installed in a VM.
+However, the configuration instructions in this guide assume the original/older Ubuntu 20.04 installed in a VM.
 
 #### Proposed strategy
 
