@@ -6,7 +6,7 @@ The process of creating ZIM files uses many packages (programs) that are not sta
 
 Finding the right mix is part of the challenge. We originally assumed Ubuntu 20.04 (Python 3.8).
 
-However, the instructions below also work well with Ubuntu 22.04 and 22.10 (Python 3.10) to generate ZIM files from YouTube playlists, using the latest Kiwix library releases, to help ensure ZIM files will be more future-proof:
+However, the instructions below also work well with Ubuntu 22.04 and 22.10 (Python 3.10) to generate ZIM files from YouTube playlists, using the latest Kiwix library releases below, to help ensure ZIM files will be more future-proof:
 * [Libzim](https://github.com/openzim/libzim)
 * [Zimscraperlib](https://github.com/openzim/python-scraperlib) (python-scraperlib)
 
