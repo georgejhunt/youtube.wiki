@@ -26,15 +26,15 @@ Consider using these latest Kiwix library releases, to help ensure ZIM files are
    * Enable bidirectional use of "Shared Clipboard".
    * Turn on Network Bridging: Devices -> Network -> Network Settings -> attached to "Bridged Adapter"
 5. Consider cloning your vanilla VM, for quick reuse later.
-6. Install the build dependencies:
+6. Install the build dependencies, running as root:
 
 ```
-sudo apt update && sudo apt upgrade
+apt update && apt upgrade
 mkdir -p /opt/iiab
-sudo apt install wget build-essential libncursesw5-dev libssl-dev \
-     libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev libffi-dev zlib1g-dev \
-     ffmpeg curl libzim-dev python3-virtualenv unzip ssh
-sudo virtualenv --python /usr/bin/python3.8 /opt/iiab/yt-venv
+apt install wget build-essential libncursesw5-dev libssl-dev libsqlite3-dev \
+     tk-dev libgdbm-dev libc6-dev libbz2-dev libffi-dev zlib1g-dev ffmpeg \
+     curl libzim-dev python3-virtualenv unzip ssh
+virtualenv --python /usr/bin/python3 /opt/iiab/yt-venv
 ```
 
 &nbsp; &nbsp; &nbsp; &nbsp;ALTERNATIVE: If you want a more recent Libzim (instead of `libzim-dev` above, provided by the OS) see the [Libzim install tips](#Libzim-install-tips) below.
