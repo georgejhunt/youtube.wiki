@@ -78,7 +78,7 @@ When you need to install libzim (in Step 6. above) here are 3 different ways:
 
 1) Run `apt install libzim-dev` which installs libzim 7.2.0 from 2022-01-20 (on 22.04) or 7.2.2 from 2022-05-18 (on 22.10).
 2) Or, install Kiwix's latest official release from https://download.openzim.org/release/libzim/
-3) Or, install Kiwix's latest "nightly" (experimental, risky) build from https://download.openzim.org/nightly/ if you're helping test Kiwix's very latest.
+3) Or, install Kiwix's latest "nightly" build (experimental, risky) build from https://download.openzim.org/nightly/ if you're helping test Kiwix's very latest.
 
 Example instructions to help with 2. or 3. above:
 
