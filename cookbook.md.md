@@ -10,8 +10,8 @@
 #### Proposed strategy
 
 1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) requires that you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
-2. Download https://mirror.pit.teraswitch.com/ubuntu-releases/20.04.5/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors).
-3. Load Ubuntu 20.04 ISO on VirtualBox (vbox) -- assumes that most people can be running vbox on whatever machine they use. To set up vbox:
+2. Download Ubuntu ISO https://mirror.pit.teraswitch.com/ubuntu-releases/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors).
+3. Load Ubuntu ISO on VirtualBox (vbox) -- assumes that most people can be running vbox on whatever machine they use. To set up vbox:
     * Make sure to size the virtual disk (.vdi file) big enough.
     * Enable guest extensions (under "devices" tab)
     * Enable shared folders with the host.
