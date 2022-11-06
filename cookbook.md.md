@@ -2,7 +2,7 @@
 ## Communicate the Easiest Setup
 #### General observations
 
-* The process of creating ZIM files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge. Latest versions of the following dependencies have been tested on Ubuntu 22.04 and 22.10 with Python 3.10 and worked well to generate ZIM files off youtube playlists.
+* The process of creating ZIM files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating ZIM's have been developed over many years by many people. Finding the right mix is part of the challenge. FYI the instructions below also work with Ubuntu 22.04 and 22.10 (Python 3.10) to generate ZIM files from YouTube playlists.
 * [Libzim](https://github.com/openzim/libzim)
 * [Zimscraperlib](https://github.com/openzim/python-scraperlib) (python-scraperlib)
 
