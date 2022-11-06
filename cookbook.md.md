@@ -1,28 +1,32 @@
-# Welcome 
+# Welcome
 ## Communicate the Easiest Setup
 #### General observations
 
-The process of creating ZIM files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating ZIM's have been developed over many years by many people.
+The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.  These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge.
 
-Finding the right mix is part of the challenge. We originally assumed Ubuntu 20.04 (Python 3.8).
+We originally recommended Ubuntu 20.04 (Python 3.8).  As of November 2022, we recommend Ubuntu 22.04 (Python 3.10) or 22.10 (Python 3.10).
 
-However, the instructions below also work well with Ubuntu 22.04 and 22.10 (Python 3.10) to generate ZIM files from YouTube playlists, using the latest Kiwix library releases below, to help ensure ZIM files will be more future-proof:
-* [Libzim](https://github.com/openzim/libzim)
-* [Zimscraperlib](https://github.com/openzim/python-scraperlib) (python-scraperlib)
+Preferably using these latest Kiwix library releases, to help ensure ZIM files are more future-proof:
+
+* [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/)
+  * Source: [github.com/openzim/libzim](https://github.com/openzim/libzim)
+* [pypi.org/project/zimscraperlib](https://pypi.org/project/zimscraperlib/)
+  * Source: [github.com/openzim/python-scraperlib](https://github.com/openzim/python-scraperlib)
 
 #### Proposed strategy
 
-1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) and [youtube2zim](https://github.com/georgejhunt/youtube/tree/tubetools/youtube2zim) (also in the tubetools branch) requires that you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
-2. If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running on bare metal etc, skip directly to Step 6.
-3. Download Ubuntu ISO https://mirror.pit.teraswitch.com/ubuntu-releases/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors).
-4. Load Ubuntu ISO on VirtualBox (vbox) -- assumes that most people can be running vbox on whatever machine they use. To set up vbox:
-    * Make sure to size the virtual disk (.vdi file) big enough.
-    * Enable guest extensions (under "devices" tab)
-    * Enable shared folders with the host.
-    * Enable bidirectional use of "Shared Clipboard"
-    * Turn on Network Bridging (Devices -> Network -> Network Settings -> attached to "Bridged Adapter")
-5. Create a virtual machine with a .vdi (virtual disk image) large enough to hold twice the expected size of the largest ZIM file). I suggest that after Ubuntu is running the way you want, that you create a clone, and use that, leaving the cloned image as backup and seed for another project or starting over. (Cloning takes less than a minute, but a full installation can take more than 30 minutes).
-6. Install the build dependencies.
+1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) and [youtube2zim](https://github.com/georgejhunt/youtube/tree/tubetools/youtube2zim) (also in the tubetools branch) requires you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
+2. If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running Ubuntu on bare metal, skip directly to Step 6.
+3. Download a suitable Ubuntu ISO from: https://mirror.pit.teraswitch.com/ubuntu-releases/
+   * Or use a closer mirror: https://launchpad.net/ubuntu/+cdmirrors
+4. Load the Ubuntu ISO into a VirtualBox (vbox) VM &mdash; recommendations:
+   * Make sure the virtual disk (.vdi file, i.e. virtual disk image) is big enough to hold twice the expected size of the largest ZIM file.
+   * Enable guest extensions (under "devices" tab).
+   * Enable shared folders with the host.
+   * Enable bidirectional use of "Shared Clipboard".
+   * Turn on Network Bridging: Devices -> Network -> Network Settings -> attached to "Bridged Adapter"
+5. Consider cloning your vanilla VM, for quick reuse later.
+6. Install the build dependencies:
 
 ```
 sudo apt update && sudo apt upgrade
