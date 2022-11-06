@@ -1,22 +1,24 @@
 # Welcome 
 ## Communicate the Easiest Setup
 #### General observations
-* The process of creating ZIM files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge. Hopefully, latest versions of the following dependencies have been tested on Ubuntu 22.04 with Python 3.10 and worked well to generate ZIM files off youtube playlists.
+
+* The process of creating ZIM files uses many packages (programs) that are not standard in a Linux installation image. The tools for generating zims have been developed over many years by many people. They have been tested, and probably work better, with somewhat older versions of things. Finding the right mix is part of the challenge. Latest versions of the following dependencies have been tested on Ubuntu 22.04 and 22.10 with Python 3.10 and worked well to generate ZIM files off youtube playlists.
 * [Libzim](https://github.com/openzim/libzim)
 * [Zimscraperlib](https://github.com/openzim/python-scraperlib) (python-scraperlib)
 
-However, for ease of use, the configuration instructions in this guide will assume ubuntu 20.04 installed in a vm.
+However, for ease of use, the configuration instructions in this guide will assume Ubuntu 20.04 installed in a VM.
 
 #### Proposed strategy
+
 1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) requires that you have a goodle account, and are signed in (this gives you access to playlists in your channel).
 2. Download https://mirror.pit.teraswitch.com/ubuntu-releases/20.04.5/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors).
-3. Load Ubuntu 20.04 iso on vbox -- assumes that most people can be running vbox on whatever machine they usse. To set up vbox:
+3. Load Ubuntu 20.04 iso on VirtualBox (vbox) -- assumes that most people can be running vbox on whatever machine they use. To set up vbox:
     * Make sure to size the virtual disk (.vdi file) big enough.
     * Enable guest extensions (under "devices" tab)
     * Enable shared folders with the host.
     * Enable bidirectional use of "Shared Clipboard"
     * Turn on Network Bridging (Devices->Network->Network Settings->attached to "Bridged Adapter")
-4. Create a virtual machine with a .vdi (virtual disk image) large enough to hold twice the expected size of the largest zim). I suggest that after Ubuntu 20.04 is running the way you want, that you create a clone, and use that, leaving the cloned image as backup and seed for another project or starting over. (Cloning takes less than a minute, but a full installation can take more than 30 minutes).
+4. Create a virtual machine with a .vdi (virtual disk image) large enough to hold twice the expected size of the largest ZIM file). I suggest that after Ubuntu 20.04 is running the way you want, that you create a clone, and use that, leaving the cloned image as backup and seed for another project or starting over. (Cloning takes less than a minute, but a full installation can take more than 30 minutes).
 5. Install the build dependencies.
 
 ```
@@ -35,7 +37,7 @@ pip3 install --upgrade google-api-python-client
 pip3 install --upgrade google-auth-oauthlib google-auth-httplib2
 pip3 install --upgrade oauth2client
 ```
-7. Get the assets that will be copied into each zim:
+7. Get the assets that will be copied into each ZIM:
 ```
 cd /opt/iiab
 git clone --branch tubetools https://github.com/georgejhunt/youtube
@@ -50,7 +52,7 @@ cd /opt/iiab/youtube
 source /opt/iiab/youtube_env/bin/activate
 python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
-9. A folder was created at /output containing a zim file with a size of 2.2GB and a log file (run.log).
+9. A folder was created at /output containing a ZIM file with a size of 2.2GB and a log file (run.log).
 10. This cookbook is intended to focus on "setup". I will update it from time to time as I discover shortcomings as I work with a new vbox instance.
 11. Look for specific "footprints" which will serve as examples of how to use tubetools.
 12. Get clear in your mind the difference between loading system software (apt-get install ..) vs installing python programs in your venv with "pip install"
