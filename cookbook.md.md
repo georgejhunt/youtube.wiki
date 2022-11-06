@@ -12,7 +12,7 @@ However, the instructions below also work well with Ubuntu 22.04 and 22.10 (Pyth
 
 #### Proposed strategy
 
-1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) requires that you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
+1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) requires that you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
 2. If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, skip directly to Step 6.
 3. Download Ubuntu ISO https://mirror.pit.teraswitch.com/ubuntu-releases/ (can use another close mirror from https://launchpad.net/ubuntu/+cdmirrors).
 4. Load Ubuntu ISO on VirtualBox (vbox) -- assumes that most people can be running vbox on whatever machine they use. To set up vbox:
