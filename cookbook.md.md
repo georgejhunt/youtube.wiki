@@ -6,9 +6,9 @@ The process of creating ZIM files from YouTube playlists uses many packages (pro
 
 We originally recommended Ubuntu 20.04 (Python 3.8).  As of November 2022, we recommend Ubuntu 22.04 (Python 3.10) or 22.10 (Python 3.10).
 
-Preferably using these latest Kiwix library releases, to help ensure ZIM files are more future-proof:
+Consider using these latest Kiwix library releases, to help ensure ZIM files are more future-proof:
 
-* [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/)
+* [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/) ([install tips](#Libzim-install-tips))
   * Source: [github.com/openzim/libzim](https://github.com/openzim/libzim)
 * [pypi.org/project/zimscraperlib](https://pypi.org/project/zimscraperlib/)
   * Source: [github.com/openzim/python-scraperlib](https://github.com/openzim/python-scraperlib)
@@ -37,7 +37,7 @@ sudo apt install wget build-essential libncursesw5-dev libssl-dev \
 sudo virtualenv --python /usr/bin/python3.8 /opt/iiab/yt-venv
 ```
 
-ALTERNATIVE: If you want a more recent Libzim (instead of `libzim-dev` above, provided by the OS) see the [separate explanation](#Libzim-tips) below.
+ALTERNATIVE: If you want a more recent Libzim (instead of `libzim-dev` above, provided by the OS) see the [Libzim install tips](#Libzim-install-tips) below.
 
 7. Enable the venv and install some python packages in it:
 
@@ -76,7 +76,7 @@ python3.8 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1z
 
 NOTE from GH: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
-### Libzim tips
+### Libzim install tips
 
 When you need to install libzim (in Step 6. above) here are 3 different ways:
 
