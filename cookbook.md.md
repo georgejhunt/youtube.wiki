@@ -4,7 +4,7 @@ The process of creating ZIM files from YouTube playlists uses many packages (pro
 
 These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge!
 
-Strongly consider using these latest Kiwix library releases, so the ZIM files you build are more future-proof:
+Strongly consider using the latest released version of these Kiwix libraries, so the ZIM files you build are more future-proof:
 
 * [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/) ([install tips](#Libzim-install-tips))
   * Source: [github.com/openzim/libzim](https://github.com/openzim/libzim)
