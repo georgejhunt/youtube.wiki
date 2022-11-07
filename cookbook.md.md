@@ -58,7 +58,7 @@ cd /opt/iiab/youtube
 ./get_js_deps.sh
 ```
 
-9. Run youtube2zim with the runtime options you need.
+9. Run youtube2zim with the [runtime options](https://github.com/georgejhunt/youtube/blob/tubetools/youtube2zim/entrypoint.py#L35-L193) you need.
 
    You need a [YouTube Data API key](https://developers.google.com/youtube/v3/getting-started) associated with your Google account.
 
