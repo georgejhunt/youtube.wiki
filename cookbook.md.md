@@ -25,7 +25,7 @@ Strongly consider using the latest released version of these Kiwix libraries, so
    * Enable shared folders with the host.
    * Enable bidirectional use of "Shared Clipboard".
    * Turn on Network Bridging: Devices -> Network -> Network Settings -> attached to "Bridged Adapter"
-5. Consider cloning your vanilla VM, for quick reuse later.
+5. Consider backing up (cloning) your base VM, for quick reuse later.
 6. Install the build dependencies, running as root:
 
 ```
