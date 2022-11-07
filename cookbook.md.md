@@ -1,6 +1,8 @@
 # Create a ZIM file from a YouTube playlist
 
-The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.  These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge.
+The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.
+
+These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge!
 
 Strongly consider using these latest Kiwix library releases, so the ZIM files you build are more future-proof:
 
