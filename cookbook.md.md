@@ -39,7 +39,7 @@ virtualenv --python /usr/bin/python3 /opt/iiab/yt-venv
 
 &nbsp; &nbsp; &nbsp; &nbsp;ALTERNATIVE: For a more recent Libzim (instead of `libzim-dev` provided by apt above) see [Libzim install tips](#Libzim-install-tips) below.
 
-7. Enable the venv (virtual environment) and install some Python packages in it:
+7. Enable the venv (virtual environment) and install some Python packages within it:
 
 ```
 source /opt/iiab/yt-venv/bin/activate
