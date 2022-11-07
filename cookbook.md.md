@@ -69,10 +69,10 @@ python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM
 ```
 
 10. Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
-11. This cookbook focuses on basic "setup."  It will updated with more suggestions and/or examples.
+11. For now this cookbook focuses on just basic setup.  It will be refined with suggestions and/or examples.
 12. Look for specific "footprints" which will serve as examples of how to use tubetools.
 13. Get clear in your mind the difference between loading system software (apt install ...) vs installing Python programs in your venv with "pip install"
-14. Searching for system programs involves "apt-cache search (look for item)".  https://pypi.org makes it very challenging to find the correct Python package &mdash; there are so many of them from authors unknown.
+14. Searching for system programs involves "apt-cache search (look for item)" &mdash; whereas https://pypi.org makes it very challenging to find the correct Python package &mdash; there are so many of them from authors unknown.
 
 NOTE from GH: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
