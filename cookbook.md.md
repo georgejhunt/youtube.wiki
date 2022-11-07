@@ -19,7 +19,7 @@ Strongly consider using the latest released version of these Kiwix libraries, so
    * If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running Ubuntu on bare metal, skip directly to Step 6.
 3. Download a suitable Ubuntu ISO from: https://mirror.pit.teraswitch.com/ubuntu-releases/
    * Or use a closer mirror: https://launchpad.net/ubuntu/+cdmirrors
-4. Load the Ubuntu ISO into a VirtualBox (vbox) VM &mdash; recommendations:
+4. Load the Ubuntu ISO into a VirtualBox (vbox) VM.  General recommendations, if you're new to VirtualBox:
    * Make sure the virtual disk (.vdi file, i.e. virtual disk image) is big enough to hold twice the expected size of the largest ZIM file.
    * Enable guest extensions (under "devices" tab).
    * Enable shared folders with the host.
