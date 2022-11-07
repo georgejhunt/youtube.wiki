@@ -72,7 +72,7 @@ source /opt/iiab/yt-venv/bin/activate
 python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
 
-10. Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
+10. RESULT: Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
 11. For now this cookbook focuses on just basic setup.  It will be refined with suggestions and/or examples.
 12. Look for specific "footprints" which will serve as examples of how to use tubetools.
 13. Get clear in your mind the difference between loading system software (apt install ...) vs installing Python programs in your venv with "pip install"
