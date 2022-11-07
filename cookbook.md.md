@@ -6,7 +6,7 @@ These tools have been developed over many years by many people (Kiwix especially
 
 Strongly consider using the latest released version of these Kiwix libraries, so the ZIM files you build are more future-proof:
 
-* [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/) ([install tips](#Libzim-install-tips))
+* [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/) **([install tips](#Libzim-install-tips))**
   * Source: [github.com/openzim/libzim](https://github.com/openzim/libzim)
 * [pypi.org/project/zimscraperlib](https://pypi.org/project/zimscraperlib/)
   * Source: [github.com/openzim/python-scraperlib](https://github.com/openzim/python-scraperlib)
