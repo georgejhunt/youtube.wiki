@@ -13,7 +13,7 @@ Strongly consider using these latest Kiwix library releases, so the ZIM files yo
 
 ## Instructions
 
-1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) and [youtube2zim](https://github.com/georgejhunt/youtube/tree/tubetools/youtube2zim) (also in the tubetools branch) requires you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
+1. Working with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) and [youtube2zim](https://github.com/georgejhunt/youtube/tree/tubetools/youtube2zim) (also in the tubetools branch) requires you have a Google account, and are signed in.  This gives you access to playlists in your YouTube channel.
 2. We originally recommended Ubuntu 20.04 (Python 3.8).
    * As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10).
    * If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running Ubuntu on bare metal, skip directly to Step 6.
