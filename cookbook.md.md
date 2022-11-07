@@ -93,4 +93,6 @@ b) `tar xvf libzim_linux-x86_64-8.0.1.tar.gz`
 c) Copy file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.0.1/lib/x86_64-linux-gnu` to directory:
 `/usr/local/lib/x86_64-linux-gnu/`
 
-d) Run `ldconfig`.  OPTIONAL: run `ldconfig -p | grep libzim` to verify it's installed.  OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
+d) Run `ldconfig`.
+  * OPTIONAL: run `ldconfig -p | grep libzim` to verify it's installed.
+  * OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
