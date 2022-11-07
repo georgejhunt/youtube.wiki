@@ -64,7 +64,7 @@ cd /opt/iiab/youtube
 #!/bin/bash -x
 # top level options for youtube2zim
 
-source /opt/iiab/youtube_env/bin/activate
+source /opt/iiab/yt-venv/bin/activate
 python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
 
