@@ -2,9 +2,7 @@
 
 The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.  These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge.
 
-We originally recommended Ubuntu 20.04 (Python 3.8).  As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10).
-
-Consider using these latest Kiwix library releases, to help ensure ZIM files are more future-proof:
+Strongly consider using these latest Kiwix library releases, so the ZIM files you build are more future-proof:
 
 * [download.openzim.org/release/libzim](https://download.openzim.org/release/libzim/) ([install tips](#Libzim-install-tips))
   * Source: [github.com/openzim/libzim](https://github.com/openzim/libzim)
@@ -14,7 +12,9 @@ Consider using these latest Kiwix library releases, to help ensure ZIM files are
 ## Instructions
 
 1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) and [youtube2zim](https://github.com/georgejhunt/youtube/tree/tubetools/youtube2zim) (also in the tubetools branch) requires you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
-2. If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running Ubuntu on bare metal, skip directly to Step 6.
+2. We originally recommended Ubuntu 20.04 (Python 3.8).
+   * As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10).
+   * If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running Ubuntu on bare metal, skip directly to Step 6.
 3. Download a suitable Ubuntu ISO from: https://mirror.pit.teraswitch.com/ubuntu-releases/
    * Or use a closer mirror: https://launchpad.net/ubuntu/+cdmirrors
 4. Load the Ubuntu ISO into a VirtualBox (vbox) VM &mdash; recommendations:
