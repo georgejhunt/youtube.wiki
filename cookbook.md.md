@@ -39,7 +39,7 @@ virtualenv --python /usr/bin/python3 /opt/iiab/yt-venv
 
 &nbsp; &nbsp; &nbsp; &nbsp;ALTERNATIVE: For a more recent Libzim (instead of `libzim-dev` provided by apt above) see [Libzim install tips](#Libzim-install-tips) below.
 
-7. Enable the venv and install some python packages in it:
+7. Enable the venv (virtual environment) and install some Python packages in it:
 
 ```
 source /opt/iiab/yt-venv/bin/activate
@@ -58,21 +58,21 @@ cd /opt/iiab/youtube
 ./get_js_deps.sh
 ```
 
-9. I created a bash script to remember the options I wanted to start the program with:
+9. Run youtube2zim with the runtime options you need.  Quick example:
 
 ```
 #!/bin/bash -x
 # top level options for youtube2zim
 
-source /opt/iiab/yt-venv/bin/activate
+source /opt/iiab/yt-env/bin/activate
 python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
 ```
 
-10. A folder was created at `/output` containing a ZIM file with a size of 2.2GB and a log file (run.log).
-11. This cookbook is intended to focus on "setup". I will update it from time to time as I discover shortcomings as I work with a new vbox instance.
+10. Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
+11. This cookbook focuses on basic "setup."  It will updated with more suggestions and/or examples.
 12. Look for specific "footprints" which will serve as examples of how to use tubetools.
-13. Get clear in your mind the difference between loading system software (apt-get install ...) vs installing python programs in your venv with "pip install"
-14. Searching for system programs involves "apt-cache search (look for item)". https://pypi.org is really challenging to find the correct python package -- there are so many of them from authors unknown.
+13. Get clear in your mind the difference between loading system software (apt install ...) vs installing Python programs in your venv with "pip install"
+14. Searching for system programs involves "apt-cache search (look for item)".  https://pypi.org makes it very challenging to find the correct Python package &mdash; there are so many of them from authors unknown.
 
 NOTE from GH: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
