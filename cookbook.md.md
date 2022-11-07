@@ -1,6 +1,4 @@
-# Welcome
-## Communicate the Easiest Setup
-#### General observations
+# Create a ZIM file from a YouTube playlist
 
 The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.  These tools have been developed over many years by many people (Kiwix especially).  Finding the right mix is part of the challenge.
 
@@ -13,7 +11,7 @@ Consider using these latest Kiwix library releases, to help ensure ZIM files are
 * [pypi.org/project/zimscraperlib](https://pypi.org/project/zimscraperlib/)
   * Source: [github.com/openzim/python-scraperlib](https://github.com/openzim/python-scraperlib)
 
-#### Proposed strategy
+## Instructions
 
 1. All work with [tubetools](https://github.com/georgejhunt/youtube/tree/tubetools/tubetools) (as of 2022-11-06 this is the name of the branch AND folder) and [youtube2zim](https://github.com/georgejhunt/youtube/tree/tubetools/youtube2zim) (also in the tubetools branch) requires you have a Google account, and are signed in (this gives you access to playlists in your YouTube channel).
 2. If you prefer [Multipass](https://Multipass.run) to create an "instant" Ubuntu VM, or are running Ubuntu on bare metal, skip directly to Step 6.
@@ -76,7 +74,7 @@ python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM
 
 NOTE from GH: As I often do, I started working on youtube2zim remotely over ssh.  But it turns out there is a lot of useful logging feedback that flows to display 0 (a local screen) that is not forwarded to a remote ssh session.  <!--to the youtube wiki!-->
 
-### Libzim install tips
+## Libzim install tips
 
 When you need to install libzim (in Step 6. above) here are 3 different ways:
 
