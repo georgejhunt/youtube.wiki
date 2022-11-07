@@ -58,11 +58,9 @@ cd /opt/iiab/youtube
 ./get_js_deps.sh
 ```
 
-9. Run youtube2zim with the [runtime options](https://github.com/georgejhunt/youtube/blob/tubetools/youtube2zim/entrypoint.py#L35-L193) you need.
+9. Run youtube2zim with the [runtime options](https://github.com/georgejhunt/youtube/blob/tubetools/youtube2zim/entrypoint.py#L18-L193) you choose.
 
-   You need a [YouTube Data API key](https://developers.google.com/youtube/v3/getting-started) associated with your Google account.
-
-   Read about their [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits) and [how these are used up](https://developers.google.com/youtube/v3/determine_quota_cost).
+   Certainly you will need a [YouTube Data API key](https://developers.google.com/youtube/v3/getting-started) associated with your Google account.  If you're interested, read about their [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits) and [how these are used up](https://developers.google.com/youtube/v3/determine_quota_cost).
 
    Quick example:
 
