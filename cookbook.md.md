@@ -37,7 +37,7 @@ apt install wget build-essential libncursesw5-dev libssl-dev libsqlite3-dev \
 virtualenv --python /usr/bin/python3 /opt/iiab/yt-venv
 ```
 
-&nbsp; &nbsp; &nbsp; &nbsp;ALTERNATIVE: For a more recent Libzim (instead of `libzim-dev` provided by apt above) see [Libzim install tips](#Libzim-install-tips) below.
+&nbsp; &nbsp; &nbsp; &nbsp;ALTERNATIVE: For a more recent Libzim (instead of `libzim-dev` provided by the OS's apt above) see [Libzim install tips](#Libzim-install-tips) below.
 
 7. Enable the venv (virtual environment) and install some Python packages within it:
 
