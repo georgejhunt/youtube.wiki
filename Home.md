@@ -13,4 +13,4 @@ the following needs were felt:
   - Provide youtube2zim with a list of ids and titles to replace the titles retrieved with the API
   - Change the appearance of web files served with custom banners
 
-Each of the above requirements is documented in its own section.
+Each of the above customization needs is documented in its own section.
