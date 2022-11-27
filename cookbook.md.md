@@ -113,4 +113,6 @@ To make the served ZIM file look good, or just to reflect a personal taste, we n
 
 Note: We use in our examples this royalty free creative commons image available at https://upload.wikimedia.org/wikipedia/commons/8/89/Pure-mathematics-formul%C3%A6-blackboard.jpg. To use it, launch youtube2zim with the argument --banner followed by the link of the image (local link not supported for the moment). In this case, an error is encountered if the provided link does not lead directly to the file. To make things easier, I upload the image to a github repository to have a stable link.
 
-Before we create or modify anything, let's see what happens with our example image. When we provide the image, we see a special "resize" where only the top part of the image is displayed as a banner.
+Before we create or modify anything, let's see what happens with our example image. When we provide the image, we see a special "resize" where only the top part of the image is displayed as a banner. What happens is that this 1600x264 image is resized to 1060x175 and then used. Since it is resized to 175 px in height, the width follows suit with the same ratio. The final result is enlarged to fill the space of the banner which is 1060x175 px. If this is not the desired result, how do you get a specific part of the image to be displayed? The solution is to provide this part under the standard size.
+
+Let's use inkscape to extract this part.
