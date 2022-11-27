@@ -121,8 +121,6 @@ Let's use inkscape to extract this part.
 
 ### Code
 
-- youtube2zim `--banner` command-line help:<br>
-https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/entrypoint.py#L144-L146
-- Thumbnail input banner automatically, if it's larger than 1060x175:<br> https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/scraper.py#L440
-- 9 possible banner sizes result, depending on browser width:<br>
-https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/templates/assets/home.css#L406-L456
+- youtube2zim's `--banner` command-line help: [youtube2zim/entrypoint.py#L144-L146](https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/entrypoint.py#L144-L146)
+- Input banner will be "thumbnailed" automatically, if it's larger than 1060×175: [youtube2zim/scraper.py#L440](https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/scraper.py#L440)
+- 9 possible banner sizes result, depending on browser width: [youtube2zim/templates/assets/home.css#L406-L456](https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/templates/assets/home.css#L406-L456)
