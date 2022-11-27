@@ -109,6 +109,8 @@ d) Run: `ldconfig`
   * OPTIONAL: Run `ldconfig -p | grep libzim` to verify it's installed.
   * OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
 
+## Add a 1060×175 banner to your ZIM file
+
 To make the served ZIM file look good, or just to reflect a personal taste, we need to do some small adjustments. It may be necessary to change the appearance by editing the css files in template/assets, but the most complicated is to provide youtube2zim with a custom banner. The reason is that the latter has a mechanism that resizes the provided image according to a logic that uses three different libraries: zimscraperlib, python-resize-image and pillow. More details on these later, let's first see how to create a banner or modify an existing one to get a satisfactory job.
 
 Note: We use in our examples this royalty free creative commons image available at https://upload.wikimedia.org/wikipedia/commons/8/89/Pure-mathematics-formul%C3%A6-blackboard.jpg. To use it, launch youtube2zim with the argument --banner followed by the link of the image (local link not supported for the moment). In this case, an error is encountered if the provided link does not lead directly to the file. To make things easier, I upload the image to a github repository to have a stable link.
@@ -116,3 +118,11 @@ Note: We use in our examples this royalty free creative commons image available 
 Before we create or modify anything, let's see what happens with our example image. When we provide the image, we see a special "resize" where only the top part of the image is displayed as a banner. What happens is that this 1600x264 image is resized to 1060x175 and then used. Since it is resized to 175 px in height, the width follows suit with the same ratio. The final result is enlarged to fill the space of the banner which is 1060x175 px. If this is not the desired result, how do you get a specific part of the image to be displayed? The solution is to provide this part under the standard size.
 
 Let's use inkscape to extract this part.
+
+### Code
+
+- youtube2zim `--banner` command-line help:<br>
+https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/entrypoint.py#L144-L146
+- Thumbnail input banner automatically, if it's larger than 1060x175:<br> https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/scraper.py#L440
+- 9 possible banner sizes result, depending on browser width:<br>
+https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/templates/assets/home.css#L406-L456
