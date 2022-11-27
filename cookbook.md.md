@@ -108,3 +108,9 @@ c) Copy file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.
 d) Run: `ldconfig`
   * OPTIONAL: Run `ldconfig -p | grep libzim` to verify it's installed.
   * OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
+
+To make the served ZIM file look good, or just to reflect a personal taste, we need to do some small adjustments. It may be necessary to change the appearance by editing the css files in template/assets, but the most complicated is to provide youtube2zim with a custom banner. The reason is that the latter has a mechanism that resizes the provided image according to a logic that uses three different libraries: zimscraperlib, python-resize-image and pillow. More details on these later, let's first see how to create a banner or modify an existing one to get a satisfactory job.
+
+Note: We use in our examples this royalty free creative commons image available at https://upload.wikimedia.org/wikipedia/commons/8/89/Pure-mathematics-formul%C3%A6-blackboard.jpg. To use it, launch youtube2zim with the argument --banner followed by the link of the image (local link not supported for the moment). In this case, an error is encountered if the provided link does not lead directly to the file. To make things easier, I upload the image to a github repository to have a stable link.
+
+Before we create or modify anything, let's see what happens with our example image. When we provide the image, we see a special "resize" where only the top part of the image is displayed as a banner.
