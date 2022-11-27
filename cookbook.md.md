@@ -119,6 +119,17 @@ Before we create or modify anything, let's see what happens with our example ima
 
 Let's use inkscape to extract this part.
 
+### Tips (DRAFT)
+
+- How do I avoid destroying the high-resolution focus of my (original) input banner?
+  - Always use an input banner that's exactly 1060x175 to avoid blurry results.
+  - If your input banner is smaller than 1060x175, you're losing an opportunity to provide higher-resolution imagery.
+  - If your input banner is larger than 1060x175, it will be thumbnailed (scaled down) just enough to fit within 1061x176.  (Its X and Y dimensions will be scaled down in the same proportion.)
+
+- Which part of my (original) input banner is actually used?
+  - If your input banner is too tall, only the [top?] [center?] [bottom?] will be used.
+  - If your input banner is too wide, only the [left side?] [center?] [right side?] will be used.
+
 ### Code
 
 - youtube2zim's `--banner` command-line help: [youtube2zim/entrypoint.py#L144-L146](https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/entrypoint.py#L144-L146)
