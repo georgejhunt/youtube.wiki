@@ -138,7 +138,7 @@ We use inkscape, a quality vector graphics software, to do this.
   - Move, reduce or enlarge the image on the page/rectangle as you wish. Press Alt+Click to see if the part of the image you want to capture is inside the page. Thanks to the rectangle you drew on the page, you will be able to see a border around part of the image that will serve as a banner.
   - If you are happy with the highlighted area, go to the file tab and click on "Export PNG Image" (Shift+Control+E).
   - To make sure you are exporting the right part, click on the page option in the sidebar that opens.
-  - Choose the target location for the export, enter a name and voila, you have a 1060x175 pixel banner to your liking.
+  - Choose the target location for the export, enter a name and voila, you have a 1060x175 px banner to your liking.
 
 
 ### Code
