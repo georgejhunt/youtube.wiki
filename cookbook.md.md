@@ -115,20 +115,31 @@ To make the served ZIM file look good, or just to reflect a personal taste, we n
 
 Note: We use in our examples this royalty free creative commons image available at https://upload.wikimedia.org/wikipedia/commons/8/89/Pure-mathematics-formul%C3%A6-blackboard.jpg. To use it, launch youtube2zim with the argument --banner followed by the link of the image (local link not supported for the moment). In this case, an error is encountered if the provided link does not lead directly to the file. To make things easier, I upload the image to a github repository to have a stable link.
 
-Before we create or modify anything, let's see what happens with our example image. When we provide the image, we see a special "resize" where only the top part of the image is displayed as a banner. What happens is that this 1600x264 image is resized to 1060x175 and then used. Since it is resized to 175 px in height, the width follows suit with the same ratio. The final result is enlarged to fill the space of the banner which is 1060x175 px. If this is not the desired result, how do you get a specific part of the image to be displayed? The solution is to provide this part under the standard size.
+Before we create or modify anything, let's see what happens with our example image. When we provide the image, we see a special "resize" where only the top part of the image is displayed as a banner. What happens is that this 1600x264 image is resized to 1060x175 and then used. Since it is resized to 175 px in height, the width follows suit with the same ratio. The final result is enlarged to fill the space of the banner which is 1060x175 px. If this is not the desired result, how do you get a specific part of the image to be displayed?
 
-Let's use inkscape to extract this part.
-
-### Tips (DRAFT)
+### Tips
 
 - How do I avoid destroying the high-resolution focus of my (original) input banner?
   - Always use an input banner that's exactly 1060x175 to avoid blurry results.
-  - If your input banner is smaller than 1060x175, you're losing an opportunity to provide higher-resolution imagery.
-  - If your input banner is larger than 1060x175, it will be thumbnailed (scaled down) just enough to fit within 1061x176.  (Its X and Y dimensions will be scaled down in the same proportion.)
-
+---    
+> If your input banner is smaller than 1060x175, you're losing an opportunity to provide higher-resolution imagery.
+> If your input banner is larger than 1060x175, it will be thumbnailed (scaled down) just enough to fit within 1061x176.  (Its X and Y dimensions will be scaled down in the same proportion.)
+---
 - Which part of my (original) input banner is actually used?
-  - If your input banner is too tall, only the [top?] [center?] [bottom?] will be used.
-  - If your input banner is too wide, only the [left side?] [center?] [right side?] will be used.
+  - If your input banner is too tall, only the top side will be used.
+  - If your input banner is too wide, only the left top side will be used.
+
+- How to create a 1060x175 banner from a large photo?
+We use inkscape, a quality vector graphics software, to do this. 
+  - Open and create a blank document with this software. 
+  - In the file tab, click on Document Properties (Shift+Control+D). In the side window that opens, enter the dimensions 1060 (width) and 175 (height) in px to resize the page.
+  - Zoom in enough on the page to draw a rectangle in a color of your choice that is the same size as the page.
+  - Now that the page is resized, import your image, again using the file tab (Ctrl+I) and drop it onto the page/rectangle.
+  - Move, reduce or enlarge the image on the page/rectangle as you wish. Press Alt+Click to see if the part of the image you want to capture is inside the page. Thanks to the rectangle you drew on the page, you will be able to see a border around part of the image that will serve as a banner.
+  - If you are happy with the highlighted area, go to the file tab and click on "Export PNG Image" (Shift+Control+E).
+  - To make sure you are exporting the right part, click on the page option in the sidebar that opens.
+  - Choose the target location for the export, enter a name and voila, you have a 1060x175 pixel banner to your liking.
+
 
 ### Code
 
