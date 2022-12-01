@@ -60,9 +60,9 @@ pip3 install --upgrade oauth2client
 8. Get the assets that will be copied into each ZIM:
 
 ```
-cd /opt/iiab
+cd /opt/iiab/yt-venv
 git clone --branch tubetools https://github.com/georgejhunt/youtube
-cd /opt/iiab/youtube
+cd /opt/iiab/yt-venv/youtube
 ./get_js_deps.sh
 ```
 
