@@ -77,16 +77,15 @@ cd /opt/iiab/yt-venv/youtube
 # top level options for youtube2zim
 
 source /opt/iiab/yt-venv/bin/activate
-python3 ./youtube2zim --api-key XXX --id XXX --type playlist --name first
+python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name first
 ```
 ---
 **Note**
-> If you want to create one zim file per playlist, the command must use youtube2zim-playlists instead of youtube2zim. In our case, using a github repository for our development, here is an example command:
+> If you want to create one ZIM file per playlist, use [youtube2zim-playlists](https://github.com/openzim/youtube#youtube2zim-playlists) instead, which is wrapper around youtube2zim:  <!-- In our case, using a github repository for our development, here is an example command: -->
 ```
-python3 ./youtube2zim/playlists --indiv-playlists --api-key XXX --type user --id XXX --playlists-name="xxx-{playlist_id}"
-
+python3 ./youtube2zim-playlists --indiv-playlists --api-key <39-CHARACTERS> --type user --id <34-CHARACTERS> --playlists-name="<34-CHARACTERS>_en_playlist-{playlist_id}"
 ```
-> See the [entrypoint.py](https://github.com/georgejhunt/youtube/blob/5d2f11ee5d2113444f2fa23c395394582629e630/youtube2zim/playlists/entrypoint.py) file to know about the arguments, or do ```youtube2zim-playlists --help``` in the terminal if you have the [pypi package](https://pypi.org/project/youtube2zim/) installed.
+> See the [entrypoint.py](https://github.com/georgejhunt/youtube/blob/5d2f11ee5d2113444f2fa23c395394582629e630/youtube2zim/playlists/entrypoint.py) file for the arguments, or run ```youtube2zim-playlists --help``` if you have the [pypi package](https://pypi.org/project/youtube2zim/) installed.
 ---
 
 10. RESULT: Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
