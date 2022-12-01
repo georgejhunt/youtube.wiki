@@ -85,7 +85,7 @@ python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type play
 ```
 python3 ./youtube2zim/playlists --indiv-playlists --api-key <39-CHARACTERS> --type user --id <34-CHARACTERS> --playlists-name="<34-CHARACTERS>_en_playlist-{playlist_id}"
 ```
-> See the [entrypoint.py](https://github.com/georgejhunt/youtube/blob/5d2f11ee5d2113444f2fa23c395394582629e630/youtube2zim/playlists/entrypoint.py) file for the arguments, or run ```youtube2zim-playlists --help``` if you have the [pypi package](https://pypi.org/project/youtube2zim/) installed.
+> See [entrypoint.py](https://github.com/georgejhunt/youtube/blob/5d2f11ee5d2113444f2fa23c395394582629e630/youtube2zim/playlists/entrypoint.py) for arguments, or run ```youtube2zim-playlists --help``` if you have the [pypi package](https://pypi.org/project/youtube2zim/) installed.
 ---
 
 10. RESULT: Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
