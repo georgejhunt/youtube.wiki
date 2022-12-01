@@ -77,8 +77,17 @@ cd /opt/iiab/yt-venv/youtube
 # top level options for youtube2zim
 
 source /opt/iiab/yt-venv/bin/activate
-python3 ./youtube2zim --api-key $API_KEY --id PLs2auPpToJpaFnv9vrgKE0BabUH0-1zlM --type playlist --name first
+python3 ./youtube2zim --api-key XXX --id XXX --type playlist --name first
 ```
+---
+**Note**
+> If you want to create one zim file per playlist, the command must use youtube2zim-playlists instead of youtube2zim. In our case, using a github repository for our development, here is an example command:
+```
+python3 ./youtube2zim/playlists --indiv-playlists --api-key XXX --type user --id XXX --playlists-name="xxx-{playlist_id}"
+
+```
+> See the [entrypoint.py](https://github.com/georgejhunt/youtube/blob/5d2f11ee5d2113444f2fa23c395394582629e630/youtube2zim/playlists/entrypoint.py) file to know about the arguments, or do ```youtube2zim-playlists --help``` in the terminal if you have the [pypi package](https://pypi.org/project/youtube2zim/) installed.
+---
 
 10. RESULT: Folder `/output` is created, containing the output ZIM file (e.g. 2.2 GB if using above playlist) and log file `run.log`
 11. For now this cookbook focuses on just basic setup.  It will be refined with suggestions and/or examples.
