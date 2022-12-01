@@ -81,7 +81,7 @@ python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type play
 ```
 ---
 **Note**
-> If you want to create one ZIM file per playlist, use [youtube2zim-playlists](https://github.com/openzim/youtube#youtube2zim-playlists) instead, which is wrapper around youtube2zim:  <!-- In our case, using a github repository for our development, here is an example command: -->
+> If you want to create one ZIM file per playlist, use [youtube2zim-playlists](https://github.com/openzim/youtube#youtube2zim-playlists) instead, which is a wrapper around youtube2zim:  <!-- In our case, using a github repository for our development, here is an example command: -->
 ```
 python3 ./youtube2zim/playlists --indiv-playlists --api-key <39-CHARACTERS> --type user --id <34-CHARACTERS> --playlists-name="<34-CHARACTERS>_en_playlist-{playlist_id}"
 ```
