@@ -135,7 +135,7 @@ Before we create or modify anything, let's see what happens with our example ima
 ---
 - Which part of my (original) input banner is actually used?
   - If your input banner is too tall, only the top side will be used.
-  - If your input banner is too wide, only the left top side will be used.
+  - If your input banner is too wide, only the left side will be used.
 
 - How to create a 1060x175 banner from a large photo?
 We use inkscape, a quality vector graphics software, to do this. 
