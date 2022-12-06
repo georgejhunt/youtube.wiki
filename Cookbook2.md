@@ -136,7 +136,7 @@ We then use respectively the `--profile` and `--banner` options to add the image
   python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --profile <url-of-image> --banner <url-of-image>
   ``` 
 
-#### Tips for creating a custom profile image or banner
+### Tips for creating a custom profile image or banner
 - How do I avoid destroying the high-resolution focus of my (original) input profile or banner?
   - Always use an input images that are exactly the recommended sizes (100x100 px for profile and 1060x175 px for banner)to avoid blurry results.
 ---    
