@@ -62,22 +62,22 @@ Please note this document is about our fork of the original youtube2zim project 
 
 ## :wrench: Installation
   1. Start by cloning the repository at the `tubetools` branch to /opt/iiab/youtube and create the output directory:
-    ```bash
+    `
     mkdir -p /opt/iiab/youtube
     mkdir -p /output
-    ```
+    `
 
   2. Install the dependencies in a virtual environment:
-    ```bash
+    `
     cd /opt/iiab/youtube
     python3 -m venv venv
     source venv/bin/activate
     pip install -r requirements.txt
-    ```
+    `
   3. Install the javascript dependencies:
-    ```
+    `
     ./get_js_dep.sh
-    ```
+    `
 ## Usage
 For the following examples, we assume that you are in the `/opt/iiab/youtube` directory and that you have activated the virtual environment.
 
