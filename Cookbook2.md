@@ -64,17 +64,12 @@ Please note this document is about our fork of the original youtube2zim project 
   1. Start by cloning the repository at the `tubetools` branch to /opt/iiab/youtube and create the output directory:
     `
     mkdir -p /opt/iiab/youtube
-    `
-
-    `
     mkdir -p /output
     `
 
   2. Install the dependencies in a virtual environment:
     `
     cd /opt/iiab/youtube
-    `
-
     python3 -m venv venv
     source venv/bin/activate
     pip install -r requirements.txt
