@@ -35,6 +35,7 @@ Please note this document is about our fork of the original youtube2zim project 
   
     1. [Pre-requisites](#pre-requisites)
         * A **Youtube API key**, which is required to use the Youtube API. You can get one following the instructions found at [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
+
         > The API key is subject to a [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits). If you are interested, read how these are used up [here](https://developers.google.com/youtube/v3/determine_quota_cost). 
         > To prevent your quota from being instantly used up when adjusting parameters or just branding, calculate ahead of time how many videos you will need to download and how many units each video will cost you. You can use the [Youtube API Explorer](https://developers.google.com/youtube/v3/docs/videos/list) to get an idea of the number of units required to download a video.
         
@@ -45,13 +46,12 @@ Please note this document is about our fork of the original youtube2zim project 
         Youtube2zim requires the following dependencies:
         * `ffmpeg`, to convert the videos to the required format.
         * `curl` and `unzip` to install Javascript dependencies
-        * `python3` and `python3-pip` to install Python dependencies
-        Install these dependencies using the following command:
+        * `python3` and `python3-pip` to install Python dependencies. Install them using the following command:
         ```bash
         sudo apt install ffmpeg curl unzip python3 python3-pip
         ```
 
-        * libzim-dev to build the ZIM file. Alternatively, you can install a recent libzim from source (instead of libzim-dev) as described [here](https://github.com/openzim/libzim/blob/master/README.md) or just follow instead the [libzim install tips](#libzim-install-tips)
+        * libzim-dev to build the ZIM file. Alternatively, you can install a recent libzim from source (instead of libzim-dev) as described [here](https://github.com/openzim/libzim/blob/master/README.md) or just follow the [libzim install tips](#libzim-install-tips)
         ```bash
         sudo apt install libzim-dev
         ```
