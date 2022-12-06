@@ -1,8 +1,8 @@
 <!--# Youtube2zim Cookbook-->
 
-The ZIM file format, being an open file format that stores wiki content for offline use, is a good candidate for non-wiki content as well. Thanks to the efforts of the openzim developers, it is possible to store youtube videos in a zim file using [youtube2zim](https://github.com/openzim/youtube). This document, far from being an official guide, is a reference that details the lessons learned from multiple tests performed with youtube2zim and the workarounds used to perform some specific actions during the process of generating and serving a ZIM file.
+# Create a ZIM file from a YouTube playlist
 
-# Table of Contents
+The ZIM file format, being an open file format that stores wiki content for offline use, is a good candidate for non-wiki content as well. Thanks to the efforts of the openzim developers, it is possible to store youtube videos in a zim file using [youtube2zim](https://github.com/openzim/youtube). This document, far from being an official guide, is a reference that details the lessons learned from multiple tests performed with youtube2zim and the workarounds used to perform some specific actions during the process of generating and serving a ZIM file.
 
 1. [Before You Begin](#before-you-begin)
 2. [Requirements](#hammer-requirements)
@@ -30,16 +30,16 @@ Please note this document is about our fork of the original youtube2zim project 
   * A hard drive with at least 100GB of free space
 
 2. [Software](#software)
-  * Linux (Ubuntu 22.04 LTS or later)
+  * Linux (Ubuntu 22.04 LTS or later).
   We originally recommended Ubuntu 20.04 (Python 3.8). As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10). Virtual machines are a good way to test the software on different versions of Ubuntu. We recommend [Multipass](https://multipass.run/) or [VirtualBox](https://www.virtualbox.org/) for this purpose.
   
     1. [Pre-requisites](#pre-requisites)
-        * A **Youtube API key**, which is required to use the Youtube API. You can get one following the instructions found at [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
+        * A **YouTube API key** is required to use the YouTube API. You can get one following the instructions found at [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
 
         > The API key is subject to a [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits). If you are interested, read how these are used up [here](https://developers.google.com/youtube/v3/determine_quota_cost). 
-        > To prevent your quota from being instantly used up when adjusting parameters or just branding, calculate ahead of time how many videos you will need to download and how many units each video will cost you. You can use the [Youtube API Explorer](https://developers.google.com/youtube/v3/docs/videos/list) to get an idea of the number of units required to download a video.
+        > To prevent your quota from being instantly used up when adjusting parameters or just branding, calculate ahead of time how many videos you will need to download and how many units each video will cost you. You can use the [YouTube API Explorer](https://developers.google.com/youtube/v3/docs/videos/list) to get an idea of the number of units required to download a video.
         
-        * A **Youtube playlist ID** is also required. Youtube2zim requires it as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
+        * A **YouTube playlist ID** is also required. Youtube2zim requires it as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
         However, it happens that videos are present in several different playlists or that these videos are simply not in any public playlist. In these cases, you have to create a playlist to group these videos and use the link. To do this, a YouTube channel is required and the playlist must be public.
         
     2. [Requirements](#requirements)
@@ -55,43 +55,41 @@ Please note this document is about our fork of the original youtube2zim project 
         ```bash
         sudo apt install libzim-dev
         ```
+
         * *OPTIONAL* `kiwix-serve`. This is not required to generate the ZIM file, but it is required to serve it. If you don't have it installed, you can install it using the following command:
         ```bash
         sudo apt install kiwix-tools
         ```
 
 ## :wrench: Installation
-  1. Start by cloning the repository at the `tubetools` branch to /opt/iiab/youtube and create the output directory:
-    
-    `
-    mkdir -p /opt/iiab/youtube
-
-    mkdir -p /output
-    `
+  1. Start by cloning the `tubetools` branch to /opt/iiab/youtube **[ SPELL OUT THE ACTUAL COMMAND PLEASE ]** and create the output directory:   
+  ```
+  mkdir -p /opt/iiab/youtube
+  mkdir -p /output
+  ```
+**[ /output WAS CREATED AUTOMATICALLY IN THE PAST; WHAT CHANGED? ]**
 
   2. Install the dependencies in a virtual environment:
-    
-    `
-    cd /opt/iiab/youtube
+  ```
+  cd /opt/iiab/youtube
+  python3 -m venv venv
+  source venv/bin/activate
+  pip install -r requirements.txt
+  ```
 
-    python3 -m venv venv
-
-    source venv/bin/activate
-
-    pip install -r requirements.txt
-    `
   3. Install the javascript dependencies:
-    `
-    ./get_js_dep.sh
-    `
+  ```bash
+  ./get_js_dep.sh
+  ```
+
 ## Usage
 For the following examples, we assume that you are in the `/opt/iiab/youtube` directory and that you have activated the virtual environment.
 
 ### Basic Usage
 To generate a ZIM file, you need to provide the following arguments:
-  * `--api_key`: Youtube API key
-  * `--id`: Youtube playlist ID
-  * `--type`: Type of Youtube source. Can be `playlist` or `channel`
+  * `--api_key`: YouTube API key
+  * `--id`: YouTube playlist ID
+  * `--type`: Type of YouTube source. Can be `playlist` or `channel`
   * `--name`: Name of the ZIM file
 
 For example, to generate a ZIM file with the name `test` from a playlist, you can use the following command:
@@ -118,6 +116,7 @@ To serve the ZIM file, you can use `kiwix-serve` (if you have it installed - see
   ```bash
   kiwix-serve --port 8080 /output/test_<month-year>.zim
   ```
+
 ## Customization and Branding
 Youtube2zim may be functional, but we quickly run into some limitations if we want to extend its scope. During our tests, we found that we needed to rename the videos. We also wanted to be able to add a custom logo and banner to the ZIM file. This section describes how to do this.
 
@@ -139,7 +138,7 @@ We then use respectively the `--profile` and `--banner` options to add the image
 
 ### Tips for creating a custom profile image or banner
 - How do I avoid destroying the high-resolution focus of my (original) input profile or banner?
-  - Always use an input images that are exactly the recommended sizes (100x100 px for profile and 1060x175 px for banner)to avoid blurry results.
+  - Always use an input images that are exactly the recommended sizes (100x100 px for profile and 1060x175 px for banner) to avoid blurry results.
 ---    
 > If your input images are smaller than the recommended sizes, you're losing an opportunity to provide higher-resolution imagery.
 > If they are larger, they will be thumbnailed (scaled down) just enough to fit the recommended sizes.  (Its X and Y dimensions will be scaled down in the same proportion.)
@@ -158,7 +157,6 @@ We use inkscape, a quality vector graphics software, to do this.
   - If you are happy with the highlighted area, go to the file tab and click on "Export PNG Image" (Shift+Control+E).
   - To make sure you are exporting the right part, click on the page option in the sidebar that opens.
   - Choose the target location for the export, enter a name and voila, you have a 1060x175 px banner to your liking.
-
 
 ### Code
 
