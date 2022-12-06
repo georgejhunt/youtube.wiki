@@ -43,7 +43,6 @@ Please note this document is about our fork of the original youtube2zim project 
         
     2. [Requirements](#requirements)
         Youtube2zim requires the following dependencies:
-        * `youtube-dlp`, a fork of youtube-dl, to download the videos from YouTube.
         * `ffmpeg`, to convert the videos to the required format.
         * `curl` and `unzip` to install Javascript dependencies
         * `python3` and `python3-pip` to install Python dependencies
