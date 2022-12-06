@@ -127,11 +127,11 @@ When we generate a ZIM file from a playlist, we want to be able to rename the vi
   ```
 
 ### Add a custom profile image and banner
-To add a custom profile image and banner, you need to have ready two (2) images urls. We recommend using the following sizes:
+To add a custom profile image and banner, you need to have ready two (2) images URLs. We recommend using the following sizes:
   * Profile image: 100x100 pixels
   * Banner: 1060x175 pixels
 
-We then use respectively the `--profile` and `--banner` options to add the images to the ZIM file. Each of these options take one (1) argument: the url of the image. The following command shows how to use these options:
+We then use respectively the `--profile` and `--banner` options to add the images to the ZIM file. Each of these options take one (1) argument: the URL of the image. The following command shows how to use these options:
   ```bash
   python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --profile <url-of-image> --banner <url-of-image>
   ``` 
