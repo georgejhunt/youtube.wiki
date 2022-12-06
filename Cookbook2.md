@@ -2,7 +2,7 @@
 
 # Create a ZIM file from a YouTube playlist
 
-The ZIM file format, being an open file format that stores wiki content for offline use, is a good candidate for non-wiki content as well. Thanks to the efforts of the openzim developers, it is possible to store YouTube videos in a zim file using [youtube2zim](https://github.com/openzim/youtube). This document, far from being an official guide, is a reference that details the lessons learned from multiple tests performed with youtube2zim and the workarounds used to perform some specific actions during the process of generating and serving a ZIM file.
+The ZIM file format, being an open file format that stores wiki content for offline use, is a good candidate for non-wiki content as well. Thanks to the efforts of the openzim developers, it is possible to store YouTube videos in a ZIM file using [youtube2zim](https://github.com/openzim/youtube). This document, far from being an official guide, is a reference that details the lessons learned from multiple tests performed with youtube2zim and the workarounds used to perform some specific actions during the process of generating and serving a ZIM file.
 
 1. [Before You Begin](#before-you-begin)
 2. [Requirements](#hammer-requirements)
