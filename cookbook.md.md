@@ -106,11 +106,11 @@ When you need to install libzim (in Step 6. above) here are 3 different ways:
 
 Example instructions to help with 2. or 3. above:
 
-a) Run: `wget https://download.openzim.org/release/libzim/libzim_linux-x86_64-8.0.1.tar.gz`
+a) Run: `wget https://download.openzim.org/release/libzim/libzim_linux-x86_64-8.1.0.tar.gz`
 
-b) Run: `tar xvf libzim_linux-x86_64-8.0.1.tar.gz`
+b) Run: `tar xvf libzim_linux-x86_64-8.1.0.tar.gz`
 
-c) Copy file `libzim.so.8.0.1` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.0.1/lib/x86_64-linux-gnu` to directory:
+c) Copy file `libzim.so.8.1.0` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.1.0/lib/x86_64-linux-gnu` to directory:
 `/usr/local/lib/x86_64-linux-gnu/`
 
 d) Run: `ldconfig`
