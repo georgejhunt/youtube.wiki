@@ -30,20 +30,20 @@ Please note this document is about our fork of the original youtube2zim project 
   * A hard drive with at least 100GB of free space
 
 2. [Software](#software)
-  * We originally recommended Ubuntu 20.04 (Python 3.8). As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10). Virtual machines are a good way to test the software on different versions of Ubuntu. We recommend [Multipass](https://multipass.run/) or [VirtualBox](https://www.virtualbox.org/) for this purpose.
+  * Linux (Ubuntu 22.04 LTS or later)
+  We originally recommended Ubuntu 20.04 (Python 3.8). As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10). Virtual machines are a good way to test the software on different versions of Ubuntu. We recommend [Multipass](https://multipass.run/) or [VirtualBox](https://www.virtualbox.org/) for this purpose.
   
     1. [Pre-requisites](#pre-requisites)
-        * [Youtube API Key](#youtube-api-key)
-          Youtube API key is required to use the Youtube API. You can get one [here](https://developers.google.com/youtube/v3/getting-started).
-        > The API key is subject to a [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits). If you are interested, read [how these are used up](https://developers.google.com/youtube/v3/determine_quota_cost). 
+        * A Youtube API key, which is required to use the Youtube API. You can get one following the instructions found on [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
+        > The API key is subject to a [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits). If you are interested, read how these are used up [here](https://developers.google.com/youtube/v3/determine_quota_cost). 
         > To prevent your quota from being instantly used up when adjusting parameters or just branding, calculate ahead of time how many videos you will need to download and how many units each video will cost you. You can use the [Youtube API Explorer](https://developers.google.com/youtube/v3/docs/videos/list) to get an idea of the number of units required to download a video.
         
-        * [Youtube playlist ID](#youtube-playlist-id)
-          Youtube2zim requires a YouTube playlist as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
+        * A Youtube playlist ID is also required. Youtube2zim requires it as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
         However, it happens that videos are present in several different playlists or that these videos are simply not in any public playlist. In these cases, you have to create a playlist to group these videos and use the link. To do this, a YouTube channel is required and the playlist must be public.
         
     2. [Requirements](#requirements)
         Youtube2zim requires the following dependencies:
+        * `youtube-dlp`, a fork of youtube-dl, to download the videos from YouTube.
         * `ffmpeg`, to convert the videos to the required format.
         * `curl` and `unzip` to install Javascript dependencies
         * `python3` and `python3-pip` to install Python dependencies
@@ -65,17 +65,16 @@ Please note this document is about our fork of the original youtube2zim project 
   1. Start by cloning the repository at the `tubetools` branch to /opt/iiab/youtube and create the output directory:
     ```bash
     mkdir -p /opt/iiab/youtube
-    ```
-    ```bash
     mkdir -p /output
     ```
 
   2. Install the dependencies in a virtual environment:
     ```bash
-    cd /opt/iiab/youtube  
+    cd /opt/iiab/youtube
     python3 -m venv venv
     source venv/bin/activate
     pip install -r requirements.txt
+    ```
   3. Install the javascript dependencies:
     ```bash
     ./get_js_dep.sh
