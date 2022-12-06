@@ -98,7 +98,7 @@ For example, to generate a ZIM file with the name `test` from a playlist, you ca
   ```
 ---
 **NOTE**
-> If you want to generate one ZIM file per playlist, use youtube2zim-playlists instead, which is a wrapper around youtube2zim:
+> If you want to generate one ZIM file per playlist, use [youtube2zim-playlists](https://github.com/openzim/youtube#youtube2zim-playlists) instead, which is a wrapper around youtube2zim:
   ```bash
   python3 ./youtube2zim/playlists --indiv-playlists --api-key <39-CHARACTERS> --type user --id <34-CHARACTERS> --playlists-name="<34-CHARACTERS>_en_playlist-{playlist_id}"
   ```
