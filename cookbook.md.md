@@ -134,8 +134,8 @@ Before we create or modify anything, let's see what happens with our example ima
 > If your input banner is larger than 1060x175, it will be thumbnailed (scaled down) just enough to fit within 1061x176.  (Its X and Y dimensions will be scaled down in the same proportion.)
 ---
 - Which part of my (original) input banner is actually used?
-  - If your input banner is too tall, only the top side will be used.
-  - If your input banner is too wide, only the left side will be used.
+  - If your input banner is too tall, only its top will be used.
+  - If your input banner is too wide, only its left side will be used.
 
 - How to create a 1060x175 banner from a large photo?
 We use inkscape, a quality vector graphics software, to do this. 
