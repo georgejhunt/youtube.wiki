@@ -34,12 +34,12 @@ Please note this document is about our fork of the original youtube2zim project 
   
     1. [Pre-requisites](#pre-requisites)
         * [Youtube API Key](#youtube-api-key)
-        Youtube API key is required to use the Youtube API. You can get one [here](https://developers.google.com/youtube/v3/getting-started).
+          Youtube API key is required to use the Youtube API. You can get one [here](https://developers.google.com/youtube/v3/getting-started).
         > The API key is subject to a [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits). If you are interested, read [how these are used up](https://developers.google.com/youtube/v3/determine_quota_cost). 
         > To prevent your quota from being instantly used up when adjusting parameters or just branding, calculate ahead of time how many videos you will need to download and how many units each video will cost you. You can use the [Youtube API Explorer](https://developers.google.com/youtube/v3/docs/videos/list) to get an idea of the number of units required to download a video.
         
         * [Youtube playlist ID](#youtube-playlist-id)
-        Youtube2zim requires a YouTube playlist as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
+          Youtube2zim requires a YouTube playlist as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
         However, it happens that videos are present in several different playlists or that these videos are simply not in any public playlist. In these cases, you have to create a playlist to group these videos and use the link. To do this, a YouTube channel is required and the playlist must be public.
         
     2. [Requirements](#requirements)
