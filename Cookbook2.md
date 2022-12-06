@@ -34,11 +34,11 @@ Please note this document is about our fork of the original youtube2zim project 
   We originally recommended Ubuntu 20.04 (Python 3.8). As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10). Virtual machines are a good way to test the software on different versions of Ubuntu. We recommend [Multipass](https://multipass.run/) or [VirtualBox](https://www.virtualbox.org/) for this purpose.
   
     1. [Pre-requisites](#pre-requisites)
-        * A Youtube API key, which is required to use the Youtube API. You can get one following the instructions found on [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
+        * A **Youtube API key**, which is required to use the Youtube API. You can get one following the instructions found at [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
         > The API key is subject to a [daily quota of 10,000 units](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits). If you are interested, read how these are used up [here](https://developers.google.com/youtube/v3/determine_quota_cost). 
         > To prevent your quota from being instantly used up when adjusting parameters or just branding, calculate ahead of time how many videos you will need to download and how many units each video will cost you. You can use the [Youtube API Explorer](https://developers.google.com/youtube/v3/docs/videos/list) to get an idea of the number of units required to download a video.
         
-        * A Youtube playlist ID is also required. Youtube2zim requires it as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
+        * A **Youtube playlist ID** is also required. Youtube2zim requires it as argument to generate a ZIM file. Channel owners can categorize their videos by grouping them in public playlists. Each of these playlists has a link to access it through the YouTube Data API (v3). 
         However, it happens that videos are present in several different playlists or that these videos are simply not in any public playlist. In these cases, you have to create a playlist to group these videos and use the link. To do this, a YouTube channel is required and the playlist must be public.
         
     2. [Requirements](#requirements)
@@ -159,4 +159,24 @@ We use inkscape, a quality vector graphics software, to do this.
 - Input banner will be "thumbnailed" automatically, if it's larger than 1060×175: [youtube2zim/scraper.py#L440](https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/scraper.py#L440)
 - 9 possible banner sizes result, depending on browser width: [youtube2zim/templates/assets/home.css#L406-L456](https://github.com/openzim/youtube/blob/a108e002b4b5b3ddcd3bcf960e12a7288b1b2cb2/youtube2zim/templates/assets/home.css#L406-L456)
 
-## Extra features
+## Extra
+### Libzim install tips
+
+When you need to install libzim, here are 3 different ways:
+
+1) Run `apt install libzim-dev` which installs libzim 7.2.0 from 2022-01-20 (on Ubuntu 22.04) or 7.2.2 from 2022-05-18 (on Ubuntu 22.10).
+2) Or, install Kiwix's latest official release from https://download.openzim.org/release/libzim/
+3) Or, install Kiwix's latest "nightly" build (experimental, risky) build from https://download.openzim.org/nightly/ if you're helping test Kiwix's very latest.
+
+Example instructions to help with 2. or 3. above:
+
+a) Run: `wget https://download.openzim.org/release/libzim/libzim_linux-x86_64-8.1.0.tar.gz`
+
+b) Run: `tar xvf libzim_linux-x86_64-8.1.0.tar.gz`
+
+c) Copy file `libzim.so.8.1.0` and its 2 symbolic links `libzim.so`, `libzim.so.8` from `libzim_linux-x86_64-8.1.0/lib/x86_64-linux-gnu` to directory:
+`/usr/local/lib/x86_64-linux-gnu/`
+
+d) Run: `ldconfig`
+  * OPTIONAL: Run `ldconfig -p | grep libzim` to verify it's installed.
+  * OPTIONAL: Run `ldd libzim.so` to look at its dependencies.
