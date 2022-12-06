@@ -48,7 +48,7 @@ Please note this document is about our fork of the original youtube2zim project 
         * `python3` and `python3-pip` to install Python dependencies
         Install these dependencies using the following command:
         ```bash
-        sudo apt install youtube-dlp ffmpeg curl unzip python3 python3-pip
+        sudo apt install ffmpeg curl unzip python3 python3-pip
         ```
 
         * libzim-dev to build the ZIM file. Alternatively, you can install a recent libzim from source (instead of libzim-dev) as described [here](https://github.com/openzim/libzim/blob/master/README.md) or just follow instead the [libzim install tips](#libzim-install-tips)
@@ -75,7 +75,7 @@ Please note this document is about our fork of the original youtube2zim project 
     pip install -r requirements.txt
     ```
   3. Install the javascript dependencies:
-    ```bash
+    ```
     ./get_js_dep.sh
     ```
 ## Usage
