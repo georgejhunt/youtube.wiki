@@ -78,14 +78,16 @@ Please note this document is about our fork of the original youtube2zim project 
     ```bash    
     python3 -m venv venv
     ```
-    ```bash
+
+    ```
     source venv/bin/activate
     ```
-    ```bash
+
+    ```
     pip install -r requirements.txt
     ```
   3. Install the javascript dependencies:
-    ```bash
+    ```
     ./get_js_dep.sh
     ```
 ## Usage
