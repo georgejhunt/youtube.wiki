@@ -1,4 +1,4 @@
-https://www.deepl.com/translator<!--# Youtube2zim Cookbook-->
+<!--# Youtube2zim Cookbook-->
 
 # Create a ZIM file from a YouTube playlist
 
@@ -78,7 +78,7 @@ Please note this document is about our fork of the original youtube2zim project 
 
   2. Install the dependencies in a virtual environment:
   ```
-  cd ./youtube
+  cd youtube/
   python3 -m venv venv
   source venv/bin/activate
   pip install -r requirements.txt
