@@ -49,6 +49,7 @@ Please note this document is about our fork of the original youtube2zim project 
         * `python3`, `python3-pip` and `python3-venv` to install Python dependencies. 
 
 Install them using the following command:
+
         ```bash
         sudo apt install ffmpeg curl unzip python3 python3-pip python3-venv
         ```
