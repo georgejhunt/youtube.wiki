@@ -69,7 +69,7 @@ Please note this document is about our fork of the original youtube2zim project 
   cd /opt/iiab/
   git clone --branch tubetools https://github.com/georgejhunt/youtube
   ```
-NB Since some changes highlighted in this document are not yet merged in https://github.com/georgejhunt/youtube, please refer for now to `json-replacer` branch of https://github.com/deldesir/youtube for the cloning part.
+> **NB** Since some changes highlighted in this document are not yet merged in `tubetools` branch of https://github.com/georgejhunt/youtube, please refer for now to `json-replacer` branch of https://github.com/deldesir/youtube for the cloning part.
 
 **[ /output WAS CREATED AUTOMATICALLY IN THE PAST; WHAT CHANGED? ]**
 
