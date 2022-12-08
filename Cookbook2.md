@@ -46,9 +46,10 @@ Please note this document is about our fork of the original youtube2zim project 
         Youtube2zim requires the following dependencies:
         * `ffmpeg`, to convert the videos to the required format.
         * `curl` and `unzip` to install Javascript dependencies
-        * `python3` and `python3-pip` to install Python dependencies. Install them using the following command:
+        * `python3`, `python3-pip` and `python3-venv` to install Python dependencies. 
+Install them using the following command:
         ```bash
-        sudo apt install ffmpeg curl unzip python3 python3-pip
+        sudo apt install ffmpeg curl unzip python3 python3-pip python3-venv
         ```
 
         * libzim-dev to build the ZIM file. Alternatively, you can install a recent libzim from source (instead of libzim-dev) as described [here](https://github.com/openzim/libzim/blob/master/README.md) or just follow the [libzim install tips](#libzim-install-tips)
