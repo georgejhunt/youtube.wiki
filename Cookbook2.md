@@ -26,7 +26,7 @@ Please note this document is about our fork of the original youtube2zim project 
 
 ## :hammer: Requirements
 1. [Hardware](#hardware)
-  * 4GB RAM **[ OR MORE, EXPLAIN WHICH JOBS ARE MEMORY-INTENSIVE IF POSSIBLE? ]**
+  * 4GB RAM (or more depending on your needs, e.g using concurrency or compressing/encoding videos on the fly) 
   * 100GB disk space (or enough to hold the generated ZIM file)
 
 2. [Software](#software)
