@@ -78,7 +78,7 @@ Please note this document is about our fork of the original youtube2zim project 
   cd youtube/
   python3 -m venv venv
   source venv/bin/activate
-  pip install -r requirements.txt
+  pip3 install -r requirements.txt
   ```
 
   3. Install the javascript dependencies:
