@@ -60,20 +60,8 @@ Please note this document is about our fork of the original youtube2zim project 
         sudo apt install libzim-dev
         ```
 
-        * *OPTIONAL* `kiwix-serve`. This is not required to generate the ZIM file, but it is required to serve it. If you don't have it installed, you can install it using the following command:
-        ```bash
-        sudo apt install kiwix-tools
-        ```
-        Note: The `kiwix-serve` command is not available in the Ubuntu 20.04 repositories. You can install it from the Ubuntu 22.04 repositories by adding the following line to your `/etc/apt/sources.list` file:
-        ```
-        deb http://archive.ubuntu.com/ubuntu/ impish main universe
-        ```
-        Then run:
-        ```
-        sudo apt update
-        sudo apt install kiwix-tools
-        ```
-
+        * *OPTIONAL* `kiwix-serve`. This is not required to generate the ZIM file, but it is required to serve it. See [kiwix-serve install tips](#kiwix-serve-install-tips)
+        
 Once the dependencies are installed, you can proceed to the youtube2zim [installation](#installation).
 
 ## :wrench: Installation
@@ -139,7 +127,7 @@ Youtube2zim may be functional, but we quickly run into some limitations if we wa
 ### Rename the videos
 When we generate a ZIM file from a playlist, we want to be able to rename the videos. This is useful when the videos are not named in a way that is easy to understand. For example, if the playlist contains videos from different channels, the videos are named after the channel. This makes it difficult to understand what the video is about. We can rename the videos using the `--custom-titles` option. This option takes two (2) text files as arguments: one contains the IDs of the videos and the other one contains the new titles. The two files must have the same number of lines, and refer to the videos in the same order. For example, if the first line of the first file contains a URL like `https://www.youtube.com/watch?v=12345678910`, the first line of the second file must contain the new title of the video. And don't forget to add a newline character at the end of each line. The following example shows how to use this option:
   ```bash
-    python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --custom-titles <path-to-file-1> <path-to-file-2>
+    python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --custom-titles <youtube-video-ids.txt> <custom-video-titles.txt>
     ```
 --- 
 **NOTE** Please note that any video that is not in the list of IDs will be ignored. This means that if you have a playlist with 100 videos and you only provide 10 IDs, the titles of the other 90 videos will not be changed. Also, an error will be raised if the number of lines in the two files is not the same, or if the two files are not provided.
