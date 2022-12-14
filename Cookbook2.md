@@ -31,7 +31,7 @@ Please note this document is about our fork of the original youtube2zim project 
 
 2. [Software](#software)
   * Linux (Ubuntu 22.04 LTS or later).
-  We originally recommended Ubuntu 20.04 (Python 3.8). As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10). Virtual machines are a good way to test the software on different versions of Ubuntu. We recommend [Multipass](https://multipass.run/) or [VirtualBox](https://www.virtualbox.org/) for this purpose.
+  We originally recommended Ubuntu 20.04 (Python 3.8). As of November 2022, we recommend Ubuntu 22.04 or 22.10 (each use Python 3.10). Virtual machines are a good way to test the software on different versions of Ubuntu (we recommend [Multipass](https://multipass.run/) or [VirtualBox](https://www.virtualbox.org/)).
   
     1. [Pre-requisites](#pre-requisites)
         * A **YouTube API key** is required to use the YouTube API. You can get one following the instructions found at [https://developers.google.com/youtube/v3/getting-started](https://developers.google.com/youtube/v3/getting-started).
@@ -137,13 +137,12 @@ To serve the ZIM file, you can use `kiwix-serve` (if you have it installed - see
 Youtube2zim may be functional, but we quickly run into some limitations if we want to extend its scope. During our tests, we found that we needed to rename the videos. We also wanted to be able to add a custom logo and banner to the ZIM file. This section describes how to do this.
 
 ### Rename the videos
-When we generate a ZIM file from a playlist, we want to be able to rename the videos. This is useful when the videos are not named in a way that is easy to understand. For example, if the playlist contains videos from different channels, the videos are named after the channel. This makes it difficult to understand what the video is about. We can rename the videos using the `--custom-titles` option. This option takes two (2) text files as arguments: one contains the ids of the videos and the other one contains the new titles. The two files must have the same number of lines. The titles must be in the same order in both files. For example, if the first line of the first file contains an url like `https://www.youtube.com/watch?v=12345678910`, the first line of the second file must contain the new title of the video. And don't forget to add a newline character at the end of each line. The following example shows how to use this option:
+When we generate a ZIM file from a playlist, we want to be able to rename the videos. This is useful when the videos are not named in a way that is easy to understand. For example, if the playlist contains videos from different channels, the videos are named after the channel. This makes it difficult to understand what the video is about. We can rename the videos using the `--custom-titles` option. This option takes two (2) text files as arguments: one contains the IDs of the videos and the other one contains the new titles. The two files must have the same number of lines, and refer to the videos in the same order. For example, if the first line of the first file contains a URL like `https://www.youtube.com/watch?v=12345678910`, the first line of the second file must contain the new title of the video. And don't forget to add a newline character at the end of each line. The following example shows how to use this option:
   ```bash
     python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --custom-titles <path-to-file-1> <path-to-file-2>
     ```
 --- 
-**NOTE** Please note that any video that is not in the list of ids will be ignored. This means that if you have a playlist with 100 videos and you only provide 10 ids, the titles of the other 90 videos will not be changed. Also, an error will be raised if the number of lines in the two files is not the same, or if one or more than two files are provided as arguments.
-
+**NOTE** Please note that any video that is not in the list of IDs will be ignored. This means that if you have a playlist with 100 videos and you only provide 10 IDs, the titles of the other 90 videos will not be changed. Also, an error will be raised if the number of lines in the two files is not the same, or if the two files are not provided.
 
 ### Add a custom profile image and banner
 To add a custom profile image and banner, you need to have ready two (2) images URLs. We recommend using the following sizes:
