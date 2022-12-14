@@ -1,3 +1,5 @@
+# MORE UP-TO-DATE: https://github.com/georgejhunt/youtube/wiki/Cookbook2
+
 # Create a ZIM file from a YouTube playlist
 
 The process of creating ZIM files from YouTube playlists uses many packages (programs) that are not included with Ubuntu.
