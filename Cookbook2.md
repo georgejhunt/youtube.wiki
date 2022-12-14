@@ -47,11 +47,12 @@ Please note this document is about our fork of the original youtube2zim project 
         * `ffmpeg`, to convert the videos to the required format.
         * `curl` and `unzip` to install Javascript dependencies
         * `python3`, `python3-pip` and `python3-venv` to install Python dependencies. 
+        * `git`, to clone the repository.
 
         Install them using the following command:
 
         ```bash
-        sudo apt install ffmpeg curl unzip python3 python3-pip python3-venv
+        sudo apt install ffmpeg curl unzip python3 python3-pip python3-venv git
         ```
 
         * libzim-dev to build the ZIM file. Alternatively, you can install a recent libzim from source (instead of libzim-dev) as described [here](https://github.com/openzim/libzim/blob/master/README.md) or just follow the [libzim install tips](#libzim-install-tips)
@@ -63,6 +64,17 @@ Please note this document is about our fork of the original youtube2zim project 
         ```bash
         sudo apt install kiwix-tools
         ```
+        Note: The `kiwix-serve` command is not available in the Ubuntu 20.04 repositories. You can install it from the Ubuntu 22.04 repositories by adding the following line to your `/etc/apt/sources.list` file:
+        ```
+        deb http://archive.ubuntu.com/ubuntu/ impish main universe
+        ```
+        Then run:
+        ```
+        sudo apt update
+        sudo apt install kiwix-tools
+        ```
+
+Once the dependencies are installed, you can proceed to the youtube2zim [installation](#installation).
 
 ## :wrench: Installation
   1. Start by cloning the `tubetools` branch to /opt/iiab/youtube   
@@ -125,10 +137,13 @@ To serve the ZIM file, you can use `kiwix-serve` (if you have it installed - see
 Youtube2zim may be functional, but we quickly run into some limitations if we want to extend its scope. During our tests, we found that we needed to rename the videos. We also wanted to be able to add a custom logo and banner to the ZIM file. This section describes how to do this.
 
 ### Rename the videos
-When we generate a ZIM file from a playlist, we want to be able to rename the videos. This is useful when the videos are not named in a way that is easy to understand. For example, if the playlist contains videos from different channels, the videos are named after the channel. This makes it difficult to understand what the video is about. We can rename the videos using the `--custom-titles` option. This option takes two (2) text files as arguments: one contains the ids of the videos and the other one contains the new titles. The two files must have the same number of lines. The titles must be in the same order in both files. For example, if the first line of the first file contains `Video 1`, the first line of the second file must contain `New title 1`. The titles must be separated by a newline character. The following command shows how to use this option:
+When we generate a ZIM file from a playlist, we want to be able to rename the videos. This is useful when the videos are not named in a way that is easy to understand. For example, if the playlist contains videos from different channels, the videos are named after the channel. This makes it difficult to understand what the video is about. We can rename the videos using the `--custom-titles` option. This option takes two (2) text files as arguments: one contains the ids of the videos and the other one contains the new titles. The two files must have the same number of lines. The titles must be in the same order in both files. For example, if the first line of the first file contains an url like `https://www.youtube.com/watch?v=12345678910`, the first line of the second file must contain the new title of the video. And don't forget to add a newline character at the end of each line. The following example shows how to use this option:
   ```bash
-  python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --custom-titles <path-to-file-1> <path-to-file-2>
-  ```
+    python3 ./youtube2zim --api-key <39-CHARACTERS> --id <34-CHARACTERS> --type playlist --name test --custom-titles <path-to-file-1> <path-to-file-2>
+    ```
+--- 
+**NOTE** Please note that any video that is not in the list of ids will be ignored. This means that if you have a playlist with 100 videos and you only provide 10 ids, the titles of the other 90 videos will not be changed. Also, an error will be raised if the number of lines in the two files is not the same, or if one or more than two files are provided as arguments.
+
 
 ### Add a custom profile image and banner
 To add a custom profile image and banner, you need to have ready two (2) images URLs. We recommend using the following sizes:
