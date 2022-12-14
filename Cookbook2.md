@@ -60,7 +60,7 @@ Please note this document is about our fork of the original youtube2zim project 
         sudo apt install libzim-dev
         ```
 
-        * *OPTIONAL* `kiwix-serve`. This is not required to generate the ZIM file, but it is required to serve it. See [kiwix-serve install tips](#kiwix-serve-install-tips)
+        * *OPTIONAL* `kiwix-serve`. This is not required to generate the ZIM file, but it is required to serve it. See [kiwix-serve install tips](#kiwix-serve-install-tips).
         
 Once the dependencies are installed, you can proceed to the youtube2zim [installation](#installation).
 
